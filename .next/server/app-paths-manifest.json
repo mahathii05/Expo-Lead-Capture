@@ -1,0 +1,6 @@
+{
+  "/(app)/buy-credits/page": "app/(app)/buy-credits/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(app)/scanner/page": "app/(app)/scanner/page.js",
+  "/(app)/export/page": "app/(app)/export/page.js"
+}
