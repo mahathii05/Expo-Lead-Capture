@@ -91,7 +91,7 @@ Export all leads as CSV
 
 ---
 
-## Key Design Decisions (from Task 11 §1)
+## Key Design Decisions
 
 - **Single Next.js API route for webhook** — avoids a separate Express server on free tier
 - **Supabase Realtime** — credit balance updates without page refresh (PDF §5, Step 7)
