@@ -24,7 +24,7 @@ import { createAdminClient } from "@/lib/supabase/server";
 import { CREDIT_PACKAGES }   from "@/lib/razorpay";
 
 // Disable Next.js body parsing — we need the exact raw bytes for HMAC
-export const config = { api: { bodyParser: false } };
+
 
 async function getRawBody(request) {
   const chunks = [];
