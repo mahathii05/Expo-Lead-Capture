@@ -25,7 +25,7 @@ Mobile-first web app for capturing leads at an expo via QR codes.
 
 ---
 
-## Tech Stack (Free-Tier Build per Task 11 §1)
+## Tech Stack (Free-Tier Build per Task 11)
 
 | Layer | Choice |
 |-------|--------|
